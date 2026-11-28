@@ -8,7 +8,8 @@ bontással és napon belüli stratégiákkal, az S&P 500-hoz (SPY) mérve.
 Eredmény: **nincs validált nyerő stratégia**; a legjobb jelölt a
 volatilitás-célzott keresztmetszeti momentum (`xs_mom_top5_vt`).
 Könyvstratégiák (Várkuti Géza: Forex stratégiák) kriptón:
-[`lab4/BOOK.md`](lab4/BOOK.md). Részletek: [`lab4/REPORT.md`](lab4/REPORT.md), protokoll:
+[`lab4/BOOK.md`](lab4/BOOK.md). A jelöltek forexen (45 pár, 2005–2026):
+[`lab4/FX.md`](lab4/FX.md). Részletek: [`lab4/REPORT.md`](lab4/REPORT.md), protokoll:
 [`lab4/PROTOCOL.md`](lab4/PROTOCOL.md), futtatás (csak publikus adat):
 
 ```sh

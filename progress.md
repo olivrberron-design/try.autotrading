@@ -1,6 +1,6 @@
 # AutoTrading: előrehaladási napló
 
-Élő dokumentum: minden munkamenet végén frissül. Legutóbbi frissítés: **2026-11-28**.
+Élő dokumentum: minden munkamenet végén frissül. Legutóbbi frissítés: **2026-11-28** (forexteszt).
 
 ## Aktuális állapot (röviden)
 
@@ -71,6 +71,15 @@ BTC-tartás évi 49,6%, Sharpe 1,10, MDD 53%.
 - **Papírteszt:** +2 stratégia (Turtle és MACD, napi, spot).
 - **Emlékeztető:** 2027-02-28-án a papírteszt kiértékelése.
 
+### 2026-11-28: A jelöltek forexen (45 pár, 2005–2026)
+- **Mind az öt jelölt veszített** forexen: Turtle, napi MACD, trend, momentum,
+  mintázat. A portfólió-Sharpe minden időszakban nulla körül vagy negatív, az
+  S&P-é 0,46–0,84. A Turtle 45 párból 3-on volt nyereséges.
+- **A USD/TRY óriási trendnyeresége a hiányzó swap műterméke.** A kamatadat nem
+  volt letölthető, ezért a G10-portfólió és a TRY nélküli portfólió is külön
+  szerepel, és mindkettő negatív.
+- Részletek: [`lab4/FX.md`](lab4/FX.md).
+
 ## Fő tanulságok eddig
 
 1. **A sok kötés költség, nem hozam.** Minden órás vagy napon belüli szabály
@@ -81,6 +90,8 @@ BTC-tartás évi 49,6%, Sharpe 1,10, MDD 53%.
    momentum.** Mindkettő bikapiacon termel, medvepiacon készpénzben ül.
 4. **Az S&P 2023–2026-ban kivételesen jó volt** (Sharpe 1,36), ezt kockázatra
    korrigálva egyik kriptós szabály sem verte.
+5. **A kriptós előny kriptó-specifikus.** Ugyanezek a szabályok forexen
+   (45 pár, 21 év) nem működtek. Más piacra csak külön teszttel szabad átvinni őket.
 
 ## Nyitott kérdések és következő lépések
 
@@ -98,6 +109,7 @@ python3 -m unittest discover -s tests          # minden offline teszt
 python3 -m lab4.run --holdout                  # lab4 család
 python3 -m lab4.patterns && python3 -m lab4.patterns --backtest
 python3 -m lab4.book_run                       # könyvstratégiák
+python3 -m lab4.fx                             # a jelöltek forexen (Yahoo napi adat)
 python3 -m lab4.paper                          # papírteszt frissítése
 ```
 
