@@ -95,6 +95,45 @@ def run_one(p, fn, first, today_idx, cost):
     return simulate(p, fn, first, today_idx, cost=cost)
 
 
+def run_book(e, now):
+    """Forward run of a book strategy on hourly data with the backtest engine."""
+    from . import book_engine as E
+    from . import book_strategies as B
+    first = date.fromisoformat(e["first_fill_day"])
+    start_ms = data._ms_of(first)
+    end_ms = int(now.timestamp() * 1000) // E.HOUR * E.HOUR      # last closed hour
+    venue = {"spot": E.SPOT, "perp": E.PERP}[e["venue"]]
+    tf_hours = {"1h": 1, "4h": 4, "1d": 24}[e["timeframe"]]
+    sleeves, dailies = [], []
+    for sym in e["symbols"]:
+        hr = data.klines(sym, first - timedelta(days=200), now.date() + timedelta(days=1), "1h")
+        bars = E.resample(hr, tf_hours)
+        strat = getattr(B, e["class"])(bars, **e.get("kwargs", {}))
+        sl, daily = E.run(strat, hr, bars, venue, start_ms, end_ms,
+                          capital=1.0 / len(e["symbols"]), risk=e["risk"])
+        sleeves.append((sym, sl))
+        dailies.append(dict(daily))
+    days = sorted(set.intersection(*[set(d) for d in dailies])) if dailies else []
+    curve = [[datetime.fromtimestamp(d * 86_400, timezone.utc).date().isoformat(),
+              round(sum(x[d] for x in dailies), 6)] for d in days]
+    rets = [curve[k + 1][1] / curve[k][1] - 1 for k in range(len(curve) - 1)]
+    state = {}
+    for sym, sl in sleeves:
+        state[sym] = {
+            "position_qty": sl.pos.qty, "entry": sl.pos.entry if sl.pos.qty else None,
+            "stop": sl.pos.stop if sl.pos.qty else None, "units": sl.pos.units,
+            "pending_orders": [{k: od.get(k) for k in ("side", "kind", "price", "tag")} for od in sl.pending],
+            "closed_trades": [{"side": t["side"], "entry": t["entry"], "exit": t["exit"], "pnl": t["pnl"],
+                               "opened": datetime.fromtimestamp(t["opened_ms"] / 1000, timezone.utc).isoformat(),
+                               "closed": datetime.fromtimestamp(t["closed_ms"] / 1000, timezone.utc).isoformat(),
+                               "reason": t["reason"]} for t in sl.trades],
+        }
+    return {"equity_curve": curve, "state": state,
+            "total_return": (curve[-1][1] - 1) if curve else 0.0,
+            "max_drawdown": metrics.max_drawdown(rets),
+            "orders": sum(2 * len(sl.trades) + (1 if sl.pos.qty else 0) for _, sl in sleeves)}
+
+
 def update(today=None):
     reg = load_registry()
     if not reg["strategies"]:
@@ -113,9 +152,22 @@ def update(today=None):
            "latest_open_day": today.isoformat(),
            "fill_model": "official 00:00 UTC daily open, cost per side as registered",
            "strategies": {}}
+    now = datetime.now(timezone.utc)
     for e in reg["strategies"]:
         first_day = date.fromisoformat(e["first_fill_day"])
         first = p.index_of(first_day)
+        if e.get("engine") == "book":
+            res = run_book(e, now)
+            bench = {}
+            for name, fn in BENCHMARKS.items():
+                b = run_one(p, fn, first, t_idx, 0.0015)
+                bench[name] = metrics.equity(b["returns"])[-1] - 1 if b["returns"] else 0.0
+            res.update({"registered_utc": e["registered_utc"], "first_fill_day": e["first_fill_day"],
+                        "engine": "book", "venue": e["venue"], "timeframe": e["timeframe"],
+                        "days": len(res["equity_curve"]), "benchmarks_total_return": bench,
+                        "spy": spy_since(first_day)})
+            out["strategies"][e["id"]] = res
+            continue
         res = run_one(p, resolve(e), first, t_idx, e["cost_per_side"])
         eq = metrics.equity(res["returns"])
         curve = [[p.date(first + i + 1).isoformat(), round(v, 6)] for i, v in enumerate(eq)]
@@ -166,6 +218,23 @@ def register(sid, module, function, files, cost=0.0015, now=None):
     return entry
 
 
+def register_book(sid, cls, timeframe, venue, symbols=("BTCUSDT", "ETHUSDT"), risk=0.01, kwargs=None,
+                  files=("lab4/book_engine.py", "lab4/book_strategies.py", "lab4/data.py"), now=None):
+    now = now or datetime.now(timezone.utc)
+    reg = load_registry()
+    if any(e["id"] == sid for e in reg["strategies"]):
+        raise SystemExit(f"{sid} already registered; use a new id for a changed strategy")
+    entry = {"id": sid, "engine": "book", "module": "lab4.book_strategies", "class": cls,
+             "kwargs": kwargs or {}, "timeframe": timeframe, "venue": venue, "symbols": list(symbols),
+             "risk": risk, "registered_utc": now.isoformat(timespec="seconds"),
+             "first_fill_day": (now.date() + timedelta(days=1)).isoformat(),
+             "frozen_files": {rel: file_sha(rel) for rel in files}}
+    reg["strategies"].append(entry)
+    PAPER.mkdir(exist_ok=True)
+    REGISTRY.write_text(json.dumps(reg, indent=1))
+    return entry
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--register", nargs=3, metavar=("ID", "MODULE", "FUNCTION"))
@@ -176,6 +245,10 @@ def main():
         return
     out = update()
     for sid, s in out["strategies"].items():
+        if s.get("engine") == "book":
+            print(f"{sid}: {s['days']} days, return {s['total_return']*100:.2f}%, orders {s['orders']}, "
+                  f"state { {k: (v['position_qty'], len(v['pending_orders'])) for k, v in s['state'].items()} }")
+            continue
         print(f"{sid}: {s['days']} days, return {s['total_return']*100:.2f}%, "
               f"orders {s['orders']}, today target {s['today_target']['weights'] if s['today_target'] else {}}")
 

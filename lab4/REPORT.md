@@ -167,6 +167,15 @@ A jel stabil sáv, nem egy szerencsés paraméter. A tőke átlagosan csak
   hozott, ez gyengébb, mint a sima momentum 33%-a.
 - Részletek: [`PATTERNS.md`](PATTERNS.md).
 
+## Könyvstratégiák (Várkuti Géza: Forex stratégiák)
+
+- 20 szabályváltozatot teszteltem kriptón (Turtle, mozgóátlag, RSI, MACD,
+  engulfing, CCI-divergencia, Dow+Fibonacci), spot long-only és perp
+  long/short változatban.
+- A Turtle volt a legjobb: évi 47,9%, Sharpe 1,40 (2019-10 – 2026-10, spot).
+  2023–2026-ban Sharpe 1,08, ez az S&P 1,36-ja alatt van.
+- Részletek: [`BOOK.md`](BOOK.md).
+
 ## Korlátok és torzítások
 
 - Összesen 18 stratégiát próbáltam ki. A legjobb holdout-eredmény ezért

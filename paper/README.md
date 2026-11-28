@@ -23,9 +23,17 @@ futnak. Csak hipotetikus kötések: nincs API-kulcs, nincs tőzsdei fiók, nincs
 - **Kiértékelés:** legalább 3–6 hónap után. Ennél rövidebb idő alatt a
   véletlen dominál.
 
-Regisztrált stratégiák (mindegyik első kitöltési napja 2026-11-22):
+Regisztrált stratégiák:
 
-- `xs_mom_top5_vt`: a legjobb historikus jelölt;
-- `btceth_trend_vt`: referencia;
-- `pattern_top5_vt`: a mintázatkeresésből épített stratégia, lásd
-  [`lab4/PATTERNS.md`](../lab4/PATTERNS.md).
+- első kitöltési nap 2026-11-22:
+  - `xs_mom_top5_vt`: a legjobb historikus jelölt;
+  - `btceth_trend_vt`: referencia;
+  - `pattern_top5_vt`: a mintázatkeresésből épített stratégia, lásd
+    [`lab4/PATTERNS.md`](../lab4/PATTERNS.md);
+- első kitöltési nap 2026-11-29:
+  - `book_turtle_spot`: Turtle a könyvből, napi, spot long-only, BTC+ETH;
+  - `book_macd_d1_spot`: MACD, napi, spot.
+
+  Ez a kettő a [`lab4/BOOK.md`](../lab4/BOOK.md) óra-alapú, stop-megbízásos
+  motorján fut (`lab4/book_engine.py`). A rekordban az aktuális pozíció és a
+  másnapra kitett stop-megbízások is szerepelnek.

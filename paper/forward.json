@@ -2,6 +2,82 @@
  "fill_model": "official 00:00 UTC daily open, cost per side as registered",
  "latest_open_day": "2026-11-28",
  "strategies": {
+  "book_macd_d1_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T19:43:10+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_turtle_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T19:43:10+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
   "btceth_trend_vt": {
    "benchmarks_total_return": {
     "bh_btc": -0.006353229170161234,
@@ -259,5 +335,5 @@
   }
  },
  "type": "FORWARD_PAPER_TEST_NO_ORDERS",
- "updated_utc": "2026-11-28T08:10:20+00:00"
+ "updated_utc": "2026-11-28T19:44:04+00:00"
 }

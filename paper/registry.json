@@ -41,6 +41,48 @@
     "lab4/features.py": "02170bae6c00199a56232a69d9830924078888d1625edd219b49b3d5371e1052",
     "lab4/pattern_strategy.py": "718d823d3b078f06976aa1cf3db3d4f181e7462d5c0a7751b24f8129a26d020e"
    }
+  },
+  {
+   "id": "book_turtle_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "Turtle",
+   "kwargs": {},
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T19:43:10+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_macd_d1_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACD",
+   "kwargs": {},
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T19:43:10+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
   }
  ]
 }

@@ -1,10 +1,14 @@
+> **Előrehaladási napló: [`progress.md`](progress.md).** Itt van minden eddigi
+> lépés, az aktuális állapot és a teendők.
+
 ## lab4 — S&P 500-hoz mért, többeszközös kutatás (2026. november)
 
 Historikus szimuláció 16 érmén, funding carry-vel, piaci helyzet szerinti
 bontással és napon belüli stratégiákkal, az S&P 500-hoz (SPY) mérve.
 Eredmény: **nincs validált nyerő stratégia**; a legjobb jelölt a
 volatilitás-célzott keresztmetszeti momentum (`xs_mom_top5_vt`).
-Részletek: [`lab4/REPORT.md`](lab4/REPORT.md), protokoll:
+Könyvstratégiák (Várkuti Géza: Forex stratégiák) kriptón:
+[`lab4/BOOK.md`](lab4/BOOK.md). Részletek: [`lab4/REPORT.md`](lab4/REPORT.md), protokoll:
 [`lab4/PROTOCOL.md`](lab4/PROTOCOL.md), futtatás (csak publikus adat):
 
 ```sh
