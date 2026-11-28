@@ -83,6 +83,669 @@
     "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
     "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
    }
+  },
+  {
+   "id": "xs_mom_top5",
+   "module": "lab4.strategies",
+   "function": "xs_mom_top5",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "tsmom_universe_vt",
+   "module": "lab4.strategies",
+   "function": "tsmom_universe_vt",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "ew_universe",
+   "module": "lab4.strategies",
+   "function": "ew_universe",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "xs_ridge_rank",
+   "module": "lab4.strategies",
+   "function": "xs_ridge_rank",
+   "warmup_days": 3407,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "regime_learned_frozen",
+   "module": "lab4.paper_extra",
+   "function": "regime_learned_frozen",
+   "warmup_days": 3407,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "xs_mom_top3_vt",
+   "module": "lab4.paper_extra",
+   "function": "xs_mom_top3_vt",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "xs_mom_top7_vt",
+   "module": "lab4.paper_extra",
+   "function": "xs_mom_top7_vt",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "xs_mom_lb14_vt",
+   "module": "lab4.paper_extra",
+   "function": "xs_mom_lb14_vt",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "xs_mom_lb56_vt",
+   "module": "lab4.paper_extra",
+   "function": "xs_mom_lb56_vt",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s1",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s1",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s2",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s2",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s3",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s3",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s4",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s4",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s5",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s5",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s6",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s6",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s7",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s7",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_random_top5_vt_s8",
+   "module": "lab4.paper_extra",
+   "function": "placebo_random_top5_vt_s8",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_weekly_coinflip_btceth_s11",
+   "module": "lab4.paper_extra",
+   "function": "placebo_weekly_coinflip_btceth_s11",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "placebo_weekly_coinflip_btceth_s12",
+   "module": "lab4.paper_extra",
+   "function": "placebo_weekly_coinflip_btceth_s12",
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "cost_per_side": 0.0015,
+   "frozen_files": {
+    "lab4/engine.py": "1a988cd572405c9b2fc59833528464a94e86151722ac895cefcedee056df3545",
+    "lab4/strategies.py": "daf9375df69f1a3c6e1a1b178e7f7274939bc1827c95958d1d15861c4738a508",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6",
+    "lab4/paper_extra.py": "65404671499a4064df86ba8c3440e013367d2da91215b103ba453e99e3938e75"
+   }
+  },
+  {
+   "id": "book_ma_21_55_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 21,
+    "slow": 55
+   },
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_ma_55_100_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 55,
+    "slow": 100
+   },
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_ma_100_200_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 100,
+    "slow": 200
+   },
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_ma_21_55_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 21,
+    "slow": 55
+   },
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_ma_55_100_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 55,
+    "slow": 100
+   },
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_ma_100_200_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 100,
+    "slow": 200
+   },
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_ma_8_12_1h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACross",
+   "kwargs": {
+    "fast": 8,
+    "slow": 12
+   },
+   "timeframe": "1h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_rsi50_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "RSI50",
+   "kwargs": {},
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_rsi50_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "RSI50",
+   "kwargs": {},
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_rsi50_mtf_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "RSI50MTF",
+   "kwargs": {},
+   "timeframe": "1h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_macd_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "MACD",
+   "kwargs": {},
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_cci_div_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "CCIDivergence",
+   "kwargs": {},
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_cci_div_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "CCIDivergence",
+   "kwargs": {},
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_dow_fib_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "DowFib",
+   "kwargs": {},
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_dow_fib_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "DowFib",
+   "kwargs": {},
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_engulfing_1h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "Engulfing",
+   "kwargs": {},
+   "timeframe": "1h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_engulfing_4h_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "Engulfing",
+   "kwargs": {},
+   "timeframe": "4h",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
+  },
+  {
+   "id": "book_engulfing_1d_spot",
+   "engine": "book",
+   "module": "lab4.book_strategies",
+   "class": "Engulfing",
+   "kwargs": {},
+   "timeframe": "1d",
+   "venue": "spot",
+   "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "risk": 0.01,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "first_fill_day": "2026-11-29",
+   "frozen_files": {
+    "lab4/book_engine.py": "18d3cc3eba897a347ea1c41a126f66cdf8d0ead3e5e928bec0ca7e3ffeb3825c",
+    "lab4/book_strategies.py": "a41129abfe47145702038e797dcf8ab28f59580d409d554c8155855d5d398ce8",
+    "lab4/data.py": "f190674d333ee0d8fee468bbb7d5f92a2a3eb9f5275754e1199bec68cbea89d6"
+   }
   }
  ]
 }

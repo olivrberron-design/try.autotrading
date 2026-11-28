@@ -108,7 +108,10 @@ def run_book(e, now):
     for sym in e["symbols"]:
         hr = data.klines(sym, first - timedelta(days=200), now.date() + timedelta(days=1), "1h")
         bars = E.resample(hr, tf_hours)
-        strat = getattr(B, e["class"])(bars, **e.get("kwargs", {}))
+        if e["class"] == "RSI50MTF":          # H1 execution with the forming H4 RSI
+            strat = B.RSI50MTF(bars, E.resample(hr, 4), **e.get("kwargs", {}))
+        else:
+            strat = getattr(B, e["class"])(bars, **e.get("kwargs", {}))
         sl, daily = E.run(strat, hr, bars, venue, start_ms, end_ms,
                           capital=1.0 / len(e["symbols"]), risk=e["risk"])
         sleeves.append((sym, sl))
@@ -143,9 +146,16 @@ def update(today=None):
             if file_sha(rel) != sha:
                 raise SystemExit(f"{rel} changed since {e['id']} was registered: re-register explicitly")
     today = today or datetime.now(timezone.utc).date()
-    earliest = min(date.fromisoformat(e["first_fill_day"]) for e in reg["strategies"])
-    start = earliest - timedelta(days=WARMUP_DAYS)
-    p = build_panel(start, today)
+    # One daily panel per distinct warm-up start: most entries need ~420 days,
+    # the ridge ranker / learned regime map train on all history since 2017.
+    def start_of(e):
+        return date.fromisoformat(e["first_fill_day"]) - timedelta(days=e.get("warmup_days", WARMUP_DAYS))
+    panels = {}
+    for st in sorted({start_of(e) for e in reg["strategies"]}):
+        panels[st] = build_panel(st, today)
+    default_start = min((start_of(e) for e in reg["strategies"] if not e.get("warmup_days")),
+                        default=min(panels))
+    p = panels[default_start]
     t_idx = p.index_of(today)
     out = {"type": "FORWARD_PAPER_TEST_NO_ORDERS",
            "updated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -155,8 +165,8 @@ def update(today=None):
     now = datetime.now(timezone.utc)
     for e in reg["strategies"]:
         first_day = date.fromisoformat(e["first_fill_day"])
-        first = p.index_of(first_day)
         if e.get("engine") == "book":
+            first = p.index_of(first_day)
             res = run_book(e, now)
             bench = {}
             for name, fn in BENCHMARKS.items():
@@ -168,6 +178,9 @@ def update(today=None):
                         "spy": spy_since(first_day)})
             out["strategies"][e["id"]] = res
             continue
+        p = panels[start_of(e)]
+        t_idx = p.index_of(today)
+        first = p.index_of(first_day)
         res = run_one(p, resolve(e), first, t_idx, e["cost_per_side"])
         eq = metrics.equity(res["returns"])
         curve = [[p.date(first + i + 1).isoformat(), round(v, 6)] for i, v in enumerate(eq)]
@@ -199,7 +212,7 @@ def update(today=None):
     return out
 
 
-def register(sid, module, function, files, cost=0.0015, now=None):
+def register(sid, module, function, files, cost=0.0015, now=None, warmup_days=None):
     """Freeze a strategy. Its first decision uses the first daily close AFTER
     registration, so every evaluated day is genuinely new data."""
     now = now or datetime.now(timezone.utc)
@@ -208,6 +221,7 @@ def register(sid, module, function, files, cost=0.0015, now=None):
         raise SystemExit(f"{sid} already registered; use a new id for a changed strategy")
     first_fill = (now.date() + timedelta(days=1)).isoformat()
     entry = {"id": sid, "module": module, "function": function,
+             **({"warmup_days": warmup_days} if warmup_days else {}),
              "registered_utc": now.isoformat(timespec="seconds"),
              "first_fill_day": first_fill, "cost_per_side": cost,
              "frozen_files": {rel: file_sha(rel) for rel in files}}

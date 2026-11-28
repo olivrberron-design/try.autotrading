@@ -4,6 +4,13 @@
 
 ## Aktuális állapot (röviden)
 
+- **2026-11-28 óta 42 stratégia fut papírteszten** (32 valódi + 10 placebo).
+  Kiértékelés: **2027-05-29**, az előre rögzített szabály szerint
+  ([`paper/EVALUATION.md`](paper/EVALUATION.md)). Közbenső ellenőrzés: 2027-02-28.
+- **Fő terv:** 70% S&P 500 + 30% kriptós Turtle. A backtestben évi 26,2% volt a
+  hozam, Sharpe 1,36, szemben az S&P évi 15,6%-ával és 0,96-os Sharpe-jával
+  (2019-10 – 2026-10). Ezt is a papírteszt komponenseiből értékeljük.
+
 - **Nincs validált nyerő stratégia.** Egyik jelölt sem verte az S&P 500-at
   kockázatra korrigálva a 2023–2026-os félretett időszakban. Hozamban többen is
   igen.
@@ -80,6 +87,16 @@ BTC-tartás évi 49,6%, Sharpe 1,10, MDD 53%.
   szerepel, és mindkettő negatív.
 - Részletek: [`lab4/FX.md`](lab4/FX.md).
 
+### 2026-11-28: 6 hónapos papírteszt, 42 stratégiával
+- **Bekerült minden spot adatból futtatható stratégia:** a lab4 család, a könyv
+  mind a 20 szabálya, az ML-rangsoroló, a tanult helyzetváltó és a momentum
+  változatai.
+- **10 placebo is fut** (véletlen döntés, azonos felépítés) a szerencse mérésére.
+- **A kiértékelési szabály előre rögzítve:** egy stratégiának az S&P-t és a
+  legjobb placebót is vernie kell, és a család egészének jobbnak kell lennie a
+  placebóknál.
+- **Kiértékelés:** 2027-05-29 (emlékeztető beállítva).
+
 ## Fő tanulságok eddig
 
 1. **A sok kötés költség, nem hozam.** Minden órás vagy napon belüli szabály
@@ -95,7 +112,8 @@ BTC-tartás évi 49,6%, Sharpe 1,10, MDD 53%.
 
 ## Nyitott kérdések és következő lépések
 
-- [ ] 2027-02-28: a papírteszt kiértékelése (3 hónap; valószínűleg még kevés a döntéshez).
+- [ ] 2027-02-28: közbenső ellenőrzés (3 hónap).
+- [ ] 2027-05-29: a 6 hónapos kiértékelés a [`paper/EVALUATION.md`](paper/EVALUATION.md) szerint.
 - [ ] Momentum + Turtle kombináció (diverzifikáció). Csak új regisztrációval,
       a meglévő rekordok átírása nélkül.
 - [ ] A PR #1 (Codex-ág) sorsa: beolvasztás vagy lezárás.

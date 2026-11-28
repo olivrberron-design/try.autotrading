@@ -18,7 +18,7 @@ jobs:
   paper:
     name: Forward paper test (public data, no orders)
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50
     permissions:
       contents: write # only to commit paper/forward.json; no credentials are used
     steps:
@@ -30,8 +30,15 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Restore public market-data cache (complete months never change)
+        uses: actions/cache@v4
+        with:
+          path: data/lab4
+          key: lab4-data-${{ github.run_id }}
+          restore-keys: lab4-data-
+
       - name: Offline lab4 tests
-        run: python -m unittest tests.test_lab4 -v
+        run: python -m unittest tests.test_lab4 tests.test_book -v
 
       - name: Update forward paper record
         run: python -m lab4.paper

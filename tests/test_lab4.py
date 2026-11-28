@@ -203,5 +203,38 @@ class PatternStrategyTest(unittest.TestCase):
                     self.assertAlmostEqual(x, y, places=9, msg=f"{a} {f}")
 
 
+class PaperExtraTest(unittest.TestCase):
+    def test_placebos_and_variants_ignore_future_data(self):
+        from lab4 import paper_extra as X
+        fns = dict(X.PLACEBOS)
+        fns.update({n: getattr(X, n) for n in ("xs_mom_top3_vt", "xs_mom_top7_vt", "xs_mom_lb14_vt",
+                                               "xs_mom_lb56_vt", "regime_learned_frozen")})
+        active = set()
+        for t in (430, 520, 610):
+            clean, dirty = synthetic_panel(), synthetic_panel(corrupt_after=t)
+            for name, fn in fns.items():
+                a, b = fn(clean, t), fn(dirty, t)
+                self.assertEqual(set(a), set(b), f"{name} t={t}")
+                for k in a:
+                    self.assertAlmostEqual(a[k], b[k], places=12)
+                if a:
+                    active.add(name)
+        self.assertGreaterEqual(len(active), len(fns) - 3, sorted(set(fns) - active))
+
+    def test_placebo_draws_depend_on_date_not_panel_start(self):
+        from lab4 import paper_extra as X
+        full = synthetic_panel(n=700)
+        shift = 5
+        late = Panel(shift * DAY_MS, 700 - shift)
+        for a in ASSETS:
+            late.add_asset(a, {(k + shift) * DAY_MS: (full.o[a][k + shift], full.h[a][k + shift],
+                                                       full.l[a][k + shift], full.c[a][k + shift],
+                                                       full.qv[a][k + shift]) for k in range(700 - shift)})
+        for t in range(500, 690, 7):
+            a = X.placebo_random_top5_vt_s1(full, t)
+            b = X.placebo_random_top5_vt_s1(late, t - shift)
+            self.assertEqual(set(a), set(b))
+
+
 if __name__ == "__main__":
     unittest.main()
