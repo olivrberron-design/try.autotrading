@@ -2,6 +2,576 @@
  "fill_model": "official 00:00 UTC daily open, cost per side as registered",
  "latest_open_day": "2026-11-28",
  "strategies": {
+  "book_cci_div_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_cci_div_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_dow_fib_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_dow_fib_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_engulfing_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_engulfing_1h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_engulfing_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_100_200_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_100_200_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_21_55_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_21_55_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_55_100_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_55_100_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_ma_8_12_1h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_macd_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
   "book_macd_d1_spot": {
    "benchmarks_total_return": {
     "bh_btc": 0.0,
@@ -37,6 +607,120 @@
     }
    },
    "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_rsi50_1d_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1d",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_rsi50_4h_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "4h",
+   "total_return": 0.0,
+   "venue": "spot"
+  },
+  "book_rsi50_mtf_spot": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "engine": "book",
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "state": {
+    "BTCUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    },
+    "ETHUSDT": {
+     "closed_trades": [],
+     "entry": null,
+     "pending_orders": [],
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
+    }
+   },
+   "timeframe": "1h",
    "total_return": 0.0,
    "venue": "spot"
   },
@@ -163,6 +847,25 @@
    },
    "total_return": 0.0
   },
+  "ew_universe": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
   "pattern_top5_vt": {
    "benchmarks_total_return": {
     "bh_btc": -0.006353229170161234,
@@ -246,6 +949,310 @@
     "fill_open": "2026-11-28",
     "weights": {}
    },
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s1": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s2": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s3": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s4": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s5": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s6": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s7": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_random_top5_vt_s8": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_weekly_coinflip_btceth_s11": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "placebo_weekly_coinflip_btceth_s12": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "regime_learned_frozen": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "tsmom_universe_vt": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "xs_mom_lb14_vt": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "xs_mom_lb56_vt": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "xs_mom_top3_vt": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "xs_mom_top5": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
    "total_return": 0.0
   },
   "xs_mom_top5_vt": {
@@ -332,8 +1339,46 @@
     "weights": {}
    },
    "total_return": 0.0
+  },
+  "xs_mom_top7_vt": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
+  },
+  "xs_ridge_rank": {
+   "benchmarks_total_return": {
+    "bh_btc": 0.0,
+    "bh_btceth": 0.0
+   },
+   "days": 0,
+   "decisions": [],
+   "equity_curve": [],
+   "first_fill_day": "2026-11-29",
+   "max_drawdown": -0.0,
+   "orders": 0,
+   "registered_utc": "2026-11-28T20:52:40+00:00",
+   "spy": {
+    "last_close": "2026-11-27",
+    "total_return": 0.0
+   },
+   "today_target": null,
+   "total_return": 0.0
   }
  },
  "type": "FORWARD_PAPER_TEST_NO_ORDERS",
- "updated_utc": "2026-11-28T19:48:10+00:00"
+ "updated_utc": "2026-11-28T21:05:23+00:00"
 }
