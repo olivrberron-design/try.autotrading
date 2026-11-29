@@ -442,12 +442,12 @@
    "equity_curve": [
     [
      "2026-11-29",
-     1.000742
+     0.994733
     ]
    ],
    "first_fill_day": "2026-11-29",
    "max_drawdown": -0.0,
-   "orders": 1,
+   "orders": 2,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
     "last_close": "2026-11-27",
@@ -455,12 +455,22 @@
    },
    "state": {
     "BTCUSDT": {
-     "closed_trades": [],
-     "entry": 59322.676515,
+     "closed_trades": [
+      {
+       "closed": "2026-11-29T08:00:00+00:00",
+       "entry": 59322.676515,
+       "exit": 58815.909484461336,
+       "opened": "2026-11-29T04:00:00+00:00",
+       "pnl": -0.0042712758451696415,
+       "reason": "stop",
+       "side": 1
+      }
+     ],
+     "entry": null,
      "pending_orders": [],
-     "position_qty": 8.428480125531302e-06,
-     "stop": 58845.332150536604,
-     "units": 1
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
     },
     "ETHUSDT": {
      "closed_trades": [],
@@ -472,7 +482,7 @@
     }
    },
    "timeframe": "4h",
-   "total_return": 0.0007420000000000204,
+   "total_return": -0.005267000000000022,
    "venue": "spot"
   },
   "book_ma_55_100_1d_spot": {
@@ -571,12 +581,12 @@
    "equity_curve": [
     [
      "2026-11-29",
-     1.0
+     0.995407
     ]
    ],
    "first_fill_day": "2026-11-29",
    "max_drawdown": -0.0,
-   "orders": 0,
+   "orders": 2,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
     "last_close": "2026-11-27",
@@ -584,16 +594,19 @@
    },
    "state": {
     "BTCUSDT": {
-     "closed_trades": [],
-     "entry": null,
-     "pending_orders": [
+     "closed_trades": [
       {
-       "kind": "market",
-       "price": null,
-       "side": 1,
-       "tag": null
+       "closed": "2026-11-29T08:00:00+00:00",
+       "entry": 59499.82504499999,
+       "exit": 59071.82787034751,
+       "opened": "2026-11-29T07:00:00+00:00",
+       "pnl": -0.0035966254886361957,
+       "reason": "stop",
+       "side": 1
       }
      ],
+     "entry": null,
+     "pending_orders": [],
      "position_qty": 0.0,
      "stop": null,
      "units": 0
@@ -608,7 +621,7 @@
     }
    },
    "timeframe": "1h",
-   "total_return": 0.0,
+   "total_return": -0.004592999999999958,
    "venue": "spot"
   },
   "book_macd_4h_spot": {
@@ -851,7 +864,20 @@
     "BTCUSDT": {
      "closed_trades": [],
      "entry": null,
-     "pending_orders": [],
+     "pending_orders": [
+      {
+       "kind": "stop",
+       "price": 75599.22,
+       "side": 1,
+       "tag": "S1"
+      },
+      {
+       "kind": "stop",
+       "price": 86999.11,
+       "side": 1,
+       "tag": "S2"
+      }
+     ],
      "position_qty": 0.0,
      "stop": null,
      "units": 0
@@ -859,7 +885,20 @@
     "ETHUSDT": {
      "closed_trades": [],
      "entry": null,
-     "pending_orders": [],
+     "pending_orders": [
+      {
+       "kind": "stop",
+       "price": 2160.5,
+       "side": 1,
+       "tag": "S1"
+      },
+      {
+       "kind": "stop",
+       "price": 2738.0,
+       "side": 1,
+       "tag": "S2"
+      }
+     ],
      "position_qty": 0.0,
      "stop": null,
      "units": 0
@@ -1742,5 +1781,5 @@
   }
  },
  "type": "FORWARD_PAPER_TEST_NO_ORDERS",
- "updated_utc": "2026-11-29T07:49:27+00:00"
+ "updated_utc": "2026-11-29T11:23:06+00:00"
 }
