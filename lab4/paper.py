@@ -100,7 +100,10 @@ def run_book(e, now):
     from . import book_engine as E
     from . import book_strategies as B
     first = date.fromisoformat(e["first_fill_day"])
-    start_ms = data._ms_of(first)
+    # Start with the last hour of the day BEFORE the first fill day, so the
+    # decision taken at that day's close (after registration) can fill on the
+    # first fill day - the same convention as the daily engine.
+    start_ms = data._ms_of(first) - E.HOUR
     end_ms = int(now.timestamp() * 1000) // E.HOUR * E.HOUR      # last closed hour
     venue = {"spot": E.SPOT, "perp": E.PERP}[e["venue"]]
     tf_hours = {"1h": 1, "4h": 4, "1d": 24}[e["timeframe"]]
@@ -116,7 +119,8 @@ def run_book(e, now):
                           capital=1.0 / len(e["symbols"]), risk=e["risk"])
         sleeves.append((sym, sl))
         dailies.append(dict(daily))
-    days = sorted(set.intersection(*[set(d) for d in dailies])) if dailies else []
+    first_day_no = data._ms_of(first) // 86_400_000
+    days = sorted(d for d in set.intersection(*[set(x) for x in dailies]) if d >= first_day_no) if dailies else []
     curve = [[datetime.fromtimestamp(d * 86_400, timezone.utc).date().isoformat(),
               round(sum(x[d] for x in dailies), 6)] for d in days]
     rets = [curve[k + 1][1] / curve[k][1] - 1 for k in range(len(curve) - 1)]

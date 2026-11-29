@@ -58,3 +58,8 @@ jobs:
             done
             test "$ok" = 1
           fi
+
+      - name: Audit rules (registry, frozen code, live decisions vs raw candles)
+        # Runs after the commit so a failure never blocks the day's record;
+        # a failing audit turns the run red and GitHub notifies the owner.
+        run: python -m lab4.paper_audit

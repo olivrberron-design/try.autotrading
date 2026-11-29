@@ -97,6 +97,23 @@ BTC-tartás évi 49,6%, Sharpe 1,10, MDD 53%.
   placebóknál.
 - **Kiértékelés:** 2027-05-29 (emlékeztető beállítva).
 
+### 2026-11-29: Szabály-audit a papírteszten
+- **Regisztráció és befagyasztott kód:** mind a 42 bejegyzés a szándékolt
+  stratégiára, paraméterekre, idősíkra és költségre mutat, a lenyomatok
+  változatlanok.
+- **Motor-egyezés:** mind a 42 stratégiánál a papírteszt-futtató ugyanazt adja,
+  mint a backteszt (2026-08 – 2026-11 ablak, legnagyobb eltérés 7·10⁻⁷).
+- **Független történeti audit** (2023–2026), mindenhol 0 eltéréssel és 0
+  kihagyott jellel:
+  - momentum: 200 kedd;
+  - BTC/ETH-trend: 1400 nap;
+  - Turtle: 59 első belépés és 113 ráépítés (szint, N, 2N stop, max. 4 egység);
+  - mozgóátlag, RSI 50 és MACD: több mint 1500 belépés.
+- **Javított hiba:** a könyvstratégiák egy nappal később indultak volna, mert a
+  11-28-i napzáró döntés kimaradt. Most ugyanúgy indulnak, mint a napi
+  stratégiák.
+- **Napi audit:** minden futás végén automatikusan lefut (`python3 -m lab4.paper_audit`).
+
 ## Fő tanulságok eddig
 
 1. **A sok kötés költség, nem hozam.** Minden órás vagy napon belüli szabály
