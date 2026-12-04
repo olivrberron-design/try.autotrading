@@ -1,13 +1,13 @@
 {
  "fill_model": "official 00:00 UTC daily open, cost per side as registered",
- "latest_open_day": "2026-12-02",
+ "latest_open_day": "2026-12-04",
  "strategies": {
   "book_cci_div_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -24,6 +24,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -60,10 +68,10 @@
   },
   "book_cci_div_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -80,6 +88,14 @@
     ],
     [
      "2026-12-02",
+     1.001421
+    ],
+    [
+     "2026-12-03",
+     1.001421
+    ],
+    [
+     "2026-12-04",
      1.001421
     ]
    ],
@@ -126,10 +142,10 @@
   },
   "book_dow_fib_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -146,6 +162,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -182,10 +206,10 @@
   },
   "book_dow_fib_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -202,6 +226,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -238,10 +270,10 @@
   },
   "book_engulfing_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -258,6 +290,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -294,10 +334,10 @@
   },
   "book_engulfing_1h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -314,6 +354,14 @@
     ],
     [
      "2026-12-02",
+     0.990793
+    ],
+    [
+     "2026-12-03",
+     0.990793
+    ],
+    [
+     "2026-12-04",
      0.990793
     ]
    ],
@@ -415,10 +463,10 @@
   },
   "book_engulfing_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -435,6 +483,14 @@
     ],
     [
      "2026-12-02",
+     1.010776
+    ],
+    [
+     "2026-12-03",
+     1.010776
+    ],
+    [
+     "2026-12-04",
      1.010776
     ]
    ],
@@ -509,10 +565,10 @@
   },
   "book_ma_100_200_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -529,6 +585,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -565,10 +629,10 @@
   },
   "book_ma_100_200_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -585,6 +649,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -621,10 +693,10 @@
   },
   "book_ma_21_55_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -641,6 +713,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -677,10 +757,10 @@
   },
   "book_ma_21_55_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -697,6 +777,14 @@
     ],
     [
      "2026-12-02",
+     0.994733
+    ],
+    [
+     "2026-12-03",
+     0.994733
+    ],
+    [
+     "2026-12-04",
      0.994733
     ]
    ],
@@ -743,10 +831,10 @@
   },
   "book_ma_55_100_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -763,6 +851,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -799,10 +895,10 @@
   },
   "book_ma_55_100_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -819,6 +915,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -855,10 +959,10 @@
   },
   "book_ma_8_12_1h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -876,11 +980,19 @@
     [
      "2026-12-02",
      0.993496
+    ],
+    [
+     "2026-12-03",
+     0.995745
+    ],
+    [
+     "2026-12-04",
+     0.995676
     ]
    ],
    "first_fill_day": "2026-11-29",
    "max_drawdown": 0.0029279661996868267,
-   "orders": 20,
+   "orders": 22,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
     "base_close_date": "2026-11-27",
@@ -936,11 +1048,11 @@
        "side": 1
       }
      ],
-     "entry": null,
+     "entry": 52576.335029999995,
      "pending_orders": [],
-     "position_qty": 0.0,
-     "stop": null,
-     "units": 0
+     "position_qty": 2.679965074150717e-06,
+     "stop": 50732.60598309501,
+     "units": 1
     },
     "ETHUSDT": {
      "closed_trades": [
@@ -990,23 +1102,23 @@
        "side": 1
       }
      ],
-     "entry": null,
+     "entry": 1579.20921,
      "pending_orders": [],
-     "position_qty": 0.0,
-     "stop": null,
-     "units": 0
+     "position_qty": 4.8951934882931675e-05,
+     "stop": 1477.1942658996038,
+     "units": 1
     }
    },
    "timeframe": "1h",
-   "total_return": -0.006503999999999954,
+   "total_return": -0.0043239999999999945,
    "venue": "spot"
   },
   "book_macd_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -1023,12 +1135,20 @@
     ],
     [
      "2026-12-02",
-     0.995718
+     0.994313
+    ],
+    [
+     "2026-12-03",
+     0.994184
+    ],
+    [
+     "2026-12-04",
+     0.994184
     ]
    ],
    "first_fill_day": "2026-11-29",
-   "max_drawdown": 0.004854000000000025,
-   "orders": 3,
+   "max_drawdown": 0.005816000000000043,
+   "orders": 4,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
     "base_close_date": "2026-11-27",
@@ -1055,24 +1175,34 @@
      "units": 0
     },
     "ETHUSDT": {
-     "closed_trades": [],
-     "entry": 1710.084615,
+     "closed_trades": [
+      {
+       "closed": "2026-12-03T00:00:00+00:00",
+       "entry": 1710.084615,
+       "exit": 1646.33642,
+       "opened": "2026-12-01T12:00:00+00:00",
+       "pnl": -0.003345911325799151,
+       "reason": "signal",
+       "side": 1
+      }
+     ],
+     "entry": null,
      "pending_orders": [],
-     "position_qty": 5.248636962660914e-05,
-     "stop": 1614.8217870397073,
-     "units": 1
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
     }
    },
    "timeframe": "4h",
-   "total_return": -0.004282000000000008,
+   "total_return": -0.005816000000000043,
    "venue": "spot"
   },
   "book_macd_d1_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -1089,6 +1219,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -1125,10 +1263,10 @@
   },
   "book_rsi50_1d_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -1145,6 +1283,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -1181,10 +1327,10 @@
   },
   "book_rsi50_4h_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -1201,12 +1347,20 @@
     ],
     [
      "2026-12-02",
-     0.984592
+     0.979985
+    ],
+    [
+     "2026-12-03",
+     0.979985
+    ],
+    [
+     "2026-12-04",
+     0.979985
     ]
    ],
    "first_fill_day": "2026-11-29",
-   "max_drawdown": 0.009830374499556038,
-   "orders": 15,
+   "max_drawdown": 0.014463472741955474,
+   "orders": 16,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
     "base_close_date": "2026-11-27",
@@ -1287,25 +1441,34 @@
        "pnl": -0.0017845754095327463,
        "reason": "signal",
        "side": 1
+      },
+      {
+       "closed": "2026-12-02T23:00:00+00:00",
+       "entry": 1678.6589099999999,
+       "exit": 1646.030407663091,
+       "opened": "2026-12-02T20:00:00+00:00",
+       "pnl": -0.005087882353228361,
+       "reason": "stop",
+       "side": 1
       }
      ],
-     "entry": 1678.6589099999999,
+     "entry": null,
      "pending_orders": [],
-     "position_qty": 0.00015593367727065476,
-     "stop": 1646.853834580381,
-     "units": 1
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
     }
    },
    "timeframe": "4h",
-   "total_return": -0.015407999999999977,
+   "total_return": -0.020015000000000005,
    "venue": "spot"
   },
   "book_rsi50_mtf_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -1322,12 +1485,20 @@
     ],
     [
      "2026-12-02",
-     0.974788
+     0.974274
+    ],
+    [
+     "2026-12-03",
+     0.974274
+    ],
+    [
+     "2026-12-04",
+     0.974274
     ]
    ],
    "first_fill_day": "2026-11-29",
-   "max_drawdown": 0.02288646979811948,
-   "orders": 27,
+   "max_drawdown": 0.023401696036566944,
+   "orders": 28,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
     "base_close_date": "2026-11-27",
@@ -1462,25 +1633,34 @@
        "pnl": -0.005109771300963239,
        "reason": "stop",
        "side": 1
+      },
+      {
+       "closed": "2026-12-02T21:00:00+00:00",
+       "entry": 1678.6589099999999,
+       "exit": 1673.0830400000002,
+       "opened": "2026-12-02T20:00:00+00:00",
+       "pnl": -0.0011360132550630017,
+       "reason": "signal",
+       "side": 1
       }
      ],
-     "entry": 1678.6589099999999,
+     "entry": null,
      "pending_orders": [],
-     "position_qty": 0.00020373739973547975,
-     "stop": 1654.7837107943728,
-     "units": 1
+     "position_qty": 0.0,
+     "stop": null,
+     "units": 0
     }
    },
    "timeframe": "1h",
-   "total_return": -0.025212000000000012,
+   "total_return": -0.025726000000000027,
    "venue": "spot"
   },
   "book_turtle_spot": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 4,
+   "days": 6,
    "engine": "book",
    "equity_curve": [
     [
@@ -1497,6 +1677,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -1516,7 +1704,7 @@
      "pending_orders": [
       {
        "kind": "stop",
-       "price": 74217.49,
+       "price": 68446.21,
        "side": 1,
        "tag": "S1"
       },
@@ -1537,13 +1725,13 @@
      "pending_orders": [
       {
        "kind": "stop",
-       "price": 2066.42,
+       "price": 1936.49,
        "side": 1,
        "tag": "S1"
       },
       {
        "kind": "stop",
-       "price": 2587.28,
+       "price": 2579.88,
        "side": 1,
        "tag": "S2"
       }
@@ -1559,10 +1747,10 @@
   },
   "btceth_trend_vt": {
    "benchmarks_total_return": {
-    "bh_btc": -0.010113702421524984,
-    "bh_btceth": -0.012352469440256475
+    "bh_btc": -0.12358720156078695,
+    "bh_btceth": -0.08361693729752062
    },
-   "days": 10,
+   "days": 12,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-21",
@@ -1618,6 +1806,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -1660,6 +1858,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-22",
@@ -1672,18 +1878,18 @@
     "total_return": 0.07110651913797805
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "ew_universe": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -1748,6 +1954,46 @@
     {
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
+     "weights": {
+      "ADA": 0.0714,
+      "BCH": 0.0714,
+      "BNB": 0.0714,
+      "BTC": 0.0714,
+      "DASH": 0.0714,
+      "ETC": 0.0714,
+      "ETH": 0.0714,
+      "IOTA": 0.0714,
+      "LTC": 0.0714,
+      "NEO": 0.0714,
+      "TRX": 0.0714,
+      "XLM": 0.0714,
+      "XRP": 0.0714,
+      "ZEC": 0.0714
+     }
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {
+      "ADA": 0.0714,
+      "BCH": 0.0714,
+      "BNB": 0.0714,
+      "BTC": 0.0714,
+      "DASH": 0.0714,
+      "ETC": 0.0714,
+      "ETH": 0.0714,
+      "IOTA": 0.0714,
+      "LTC": 0.0714,
+      "NEO": 0.0714,
+      "TRX": 0.0714,
+      "XLM": 0.0714,
+      "XRP": 0.0714,
+      "ZEC": 0.0714
+     }
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
      "weights": {
       "ADA": 0.0714,
       "BCH": 0.0714,
@@ -1778,10 +2024,18 @@
     [
      "2026-12-02",
      1.01052
+    ],
+    [
+     "2026-12-03",
+     0.989066
+    ],
+    [
+     "2026-12-04",
+     0.96744
     ]
    ],
    "first_fill_day": "2026-11-29",
-   "max_drawdown": 0.004439653459192061,
+   "max_drawdown": 0.046882042855372896,
    "orders": 14,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
@@ -1790,8 +2044,8 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {
      "ADA": 0.0714,
      "BCH": 0.0714,
@@ -1809,14 +2063,14 @@
      "ZEC": 0.0714
     }
    },
-   "total_return": 0.010520420102243966
+   "total_return": -0.03255974205145595
   },
   "pattern_top5_vt": {
    "benchmarks_total_return": {
-    "bh_btc": -0.010113702421524984,
-    "bh_btceth": -0.012352469440256475
+    "bh_btc": -0.12358720156078695,
+    "bh_btceth": -0.08361693729752062
    },
-   "days": 10,
+   "days": 12,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-21",
@@ -1872,6 +2126,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -1913,6 +2177,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -1926,18 +2198,18 @@
     "total_return": 0.07110651913797805
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s1": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -1958,6 +2230,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -1972,6 +2254,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -1984,18 +2274,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s2": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2016,6 +2306,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2030,6 +2330,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2042,18 +2350,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s3": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2074,6 +2382,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2088,6 +2406,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2100,18 +2426,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s4": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2132,6 +2458,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2146,6 +2482,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2158,18 +2502,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s5": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2190,6 +2534,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2204,6 +2558,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2216,18 +2578,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s6": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2248,6 +2610,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2262,6 +2634,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2274,18 +2654,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s7": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2306,6 +2686,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2320,6 +2710,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2332,18 +2730,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_random_top5_vt_s8": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2364,6 +2762,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2378,6 +2786,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2390,18 +2806,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "placebo_weekly_coinflip_btceth_s11": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2430,6 +2846,20 @@
      "weights": {
       "ETH": 0.6213
      }
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {
+      "ETH": 0.6213
+     }
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {
+      "ETH": 0.6245
+     }
     }
    ],
    "equity_curve": [
@@ -2444,10 +2874,18 @@
     [
      "2026-12-02",
      1.005142
+    ],
+    [
+     "2026-12-03",
+     0.998982
+    ],
+    [
+     "2026-12-04",
+     0.986673
     ]
    ],
    "first_fill_day": "2026-11-29",
-   "max_drawdown": 0.0007411991809485041,
+   "max_drawdown": 0.01910272434535898,
    "orders": 1,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
@@ -2456,20 +2894,20 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {
-     "ETH": 0.6213
+     "ETH": 0.6245
     }
    },
-   "total_return": 0.005142357736314995
+   "total_return": -0.01332727863842853
   },
   "placebo_weekly_coinflip_btceth_s12": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2498,6 +2936,20 @@
      "weights": {
       "ETH": 0.6213
      }
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {
+      "ETH": 0.6213
+     }
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {
+      "ETH": 0.6245
+     }
     }
    ],
    "equity_curve": [
@@ -2512,10 +2964,18 @@
     [
      "2026-12-02",
      1.005142
+    ],
+    [
+     "2026-12-03",
+     0.998982
+    ],
+    [
+     "2026-12-04",
+     0.986673
     ]
    ],
    "first_fill_day": "2026-11-29",
-   "max_drawdown": 0.0007411991809485041,
+   "max_drawdown": 0.01910272434535898,
    "orders": 1,
    "registered_utc": "2026-11-28T20:52:40+00:00",
    "spy": {
@@ -2524,20 +2984,20 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {
-     "ETH": 0.6213
+     "ETH": 0.6245
     }
    },
-   "total_return": 0.005142357736314995
+   "total_return": -0.01332727863842853
   },
   "regime_learned_frozen": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2558,6 +3018,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2571,6 +3041,14 @@
     ],
     [
      "2026-12-02",
+     1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
      1.0
     ]
    ],
@@ -2584,18 +3062,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "tsmom_universe_vt": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2616,6 +3094,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2630,6 +3118,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2642,18 +3138,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_mom_lb14_vt": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2674,6 +3170,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2688,6 +3194,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2700,18 +3214,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_mom_lb56_vt": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2732,6 +3246,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2746,6 +3270,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2758,18 +3290,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_mom_top3_vt": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2790,6 +3322,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2804,6 +3346,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2816,18 +3366,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_mom_top5": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -2848,6 +3398,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2862,6 +3422,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -2874,18 +3442,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_mom_top5_vt": {
    "benchmarks_total_return": {
-    "bh_btc": -0.010113702421524984,
-    "bh_btceth": -0.012352469440256475
+    "bh_btc": -0.12358720156078695,
+    "bh_btceth": -0.08361693729752062
    },
-   "days": 10,
+   "days": 12,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-21",
@@ -2941,6 +3509,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -2983,6 +3561,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-22",
@@ -2995,18 +3581,18 @@
     "total_return": 0.07110651913797805
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_mom_top7_vt": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -3027,6 +3613,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -3041,6 +3637,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -3053,18 +3657,18 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   },
   "xs_ridge_rank": {
    "benchmarks_total_return": {
-    "bh_btc": 0.003931655520811317,
-    "bh_btceth": 0.006104107099238698
+    "bh_btc": -0.11115190319426183,
+    "bh_btceth": -0.06630252666435821
    },
-   "days": 3,
+   "days": 5,
    "decisions": [
     {
      "decided_at_close_of": "2026-11-28",
@@ -3085,6 +3689,16 @@
      "decided_at_close_of": "2026-12-01",
      "fill_open": "2026-12-02",
      "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-02",
+     "fill_open": "2026-12-03",
+     "weights": {}
+    },
+    {
+     "decided_at_close_of": "2026-12-03",
+     "fill_open": "2026-12-04",
+     "weights": {}
     }
    ],
    "equity_curve": [
@@ -3099,6 +3713,14 @@
     [
      "2026-12-02",
      1.0
+    ],
+    [
+     "2026-12-03",
+     1.0
+    ],
+    [
+     "2026-12-04",
+     1.0
     ]
    ],
    "first_fill_day": "2026-11-29",
@@ -3111,13 +3733,13 @@
     "total_return": 0.014471630493945398
    },
    "today_target": {
-    "decided_at_close_of": "2026-12-01",
-    "fill_open": "2026-12-02",
+    "decided_at_close_of": "2026-12-03",
+    "fill_open": "2026-12-04",
     "weights": {}
    },
    "total_return": 0.0
   }
  },
  "type": "FORWARD_PAPER_TEST_NO_ORDERS",
- "updated_utc": "2026-12-02T21:51:55+00:00"
+ "updated_utc": "2026-12-04T01:19:42+00:00"
 }
